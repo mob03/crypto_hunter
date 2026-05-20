@@ -56,7 +56,7 @@ Ensure you have Go installed (1.18 or higher due to Generics utilization).
 Clone the repository and build the optimized native binary:
 ```bash
 git clone [https://github.com/YOUR-USERNAME/crypto_hunter_go.git](https://github.com/YOUR-USERNAME/crypto_hunter_go.git)
-cd crypto_hunter_go
+cd crypto_hunter
 build.bat
 
 Usage and Flags
