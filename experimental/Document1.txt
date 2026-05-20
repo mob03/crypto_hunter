@@ -1,3 +1,0 @@
-cd C:\sti\til\prosjektet
-go build -trimpath -ldflags="-s -w" -o program.exe
-.\program.exe
