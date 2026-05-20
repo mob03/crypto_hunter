@@ -1,1 +1,0 @@
-go build -o crypto_hunter_go.exe crypto_hunter_go_v1_10.go
